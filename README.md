@@ -1,0 +1,2 @@
+# luisfernando
+pensamento comp
